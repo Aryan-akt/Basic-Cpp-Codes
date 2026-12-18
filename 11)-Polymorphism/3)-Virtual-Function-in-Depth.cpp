@@ -1,50 +1,68 @@
 #include <iostream>
-#include <cstring>
 using namespace std;
 
-class media
+class life
 {
     protected:
-        char name[50];
-        int size;
-        char type[10];
+        string name;
+        int lifespan;
 
     public:
-        media(char *n, int s, char *t)
+        life(string n, int l)
         {
-            strcpy(name, n);
-            strcpy(type, t);
-            size = s;
+            name = n;
+            lifespan = l;
         }
 
         virtual void display(){}
 };
 
-class video : public media
+class plant : public life
 {
-    float vidLenght;
+    string Pspecies;
 
     public:
-        video(char *n, int s, char *t, float vl) : media(n, s, t)
+        plant(string n, int l, string p) : life(n, l)
         {
-            vidLenght = vl;
+            Pspecies = p;
         }
-};
 
-class audio : public media
-{
-    float audLenght;
-
-    public:
-        audio(char *n, int s, char *t, float al) : media(n, s, t)
+        void display()
         {
-            audLenght = al;
+            cout << "Name of plant: " << name << endl;
+            cout << "Lifespan of plant: " << lifespan << endl;
+            cout << "Type of plant: " << Pspecies << endl;
         }
-};
+    };
+    
+    class animal : public life
+    {
+        string Aspecies;
+        
+        public:
+            animal(string n, int l, string a) : life(n, l)
+            {
+                Aspecies = a;
+            }
+
+            void display()
+            {
+                cout << "Name of animal: " << name << endl;
+                cout << "Lifespan of animal: " << lifespan << endl;
+                cout << "Type of animal: " << Aspecies << endl;
+            }
+    };
 
 int main()
 {
+    string name, Pspecies, Aspecies;
+    int lifespan;
+
+    name = "tulsi", Pspecies = "Ocimum tenuiflorum";
+    lifespan = 3;
     
+    plant homeGrown(name, lifespan, Pspecies);
+    homeGrown.display();
 
     return 0;
 }
