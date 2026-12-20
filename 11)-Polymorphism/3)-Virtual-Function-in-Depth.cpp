@@ -4,6 +4,7 @@
   2) They are accessed by object pointers.
   3) Virtual functions can be a friend of another class.
   4) A virtual function in base class may or may not be used.
+  5) If a virtual function is defined in a base class, there is no need to redifine it in derived class.
 */
 
 #include <iostream>
@@ -22,7 +23,7 @@ class life
             lifespan = l;
         }
 
-        virtual void display(){}        // If "virtual" was missing here, then the pointers in line 73-78 would give blank output, because
+        virtual void display(){}        // If "virtual" was missing here, then the pointers in line 82-87 would give blank output, because
 };                                      // this base class functions would have been called instead of the derived class functions.
 
 class plant : public life
@@ -76,7 +77,7 @@ int main()
     l = 20;
     
     animal domestic(n, l, as);
-    // domestic.display();                  // Even if "virtual" was missing in line 17, derived class functions would only be called.
+    // domestic.display();                  // Even if "virtual" was missing in line 26, derived class functions would only be called.
 
     life *p[2];
     p[0] = &homeGrown;
