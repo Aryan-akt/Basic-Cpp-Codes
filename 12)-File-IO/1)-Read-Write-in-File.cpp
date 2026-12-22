@@ -19,7 +19,7 @@ int main()
     string str1 = "Today is 21st December 2026.";       // Create 2 strings.
     string str2;
 
-    ofstream obj1("Sample-File-1.txt");          // Creates object "obj1" and opens file "Sample-File-1.txt" using constructor method.
+    ofstream obj1("Sample-File-1.txt");         // Creates object "obj1" and opens file "Sample-File-1.txt" using constructor method.
     obj1 << str1;                               // Writes the contents of "str1" into the file "Sample-File-1.txt".
 
     ifstream obj2("Sample-File-2.txt");         // Creates object "obj2" and opens file "Sample-File-2.txt".
@@ -35,6 +35,5 @@ int main()
         cout << str2 << endl;
     }
     
-
     return 0;
 }
