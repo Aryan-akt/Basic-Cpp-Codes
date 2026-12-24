@@ -1,7 +1,3 @@
-#include <iostream>
-#include <fstream>
-using namespace std;
-
 /*
 -> The <fstream> header provides three main classes:
     • ifstream (Input File Stream). Reads data from files.
@@ -13,6 +9,10 @@ using namespace std;
     • Using constructor.
     • Using the member function "open()". 
 */
+
+#include <iostream>
+#include <fstream>
+using namespace std;
 
 int main()
 {

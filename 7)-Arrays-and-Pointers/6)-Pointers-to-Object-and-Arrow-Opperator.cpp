@@ -44,7 +44,6 @@ int main()
     ptr->get();
 
     
-
     // ARROW OPPERATOR :-
 
     student *p = new student[4];        // This creates an array of 4 new objects of class "student".

@@ -20,7 +20,6 @@ int main()
         getline(o2, str);
         cout << str << endl;
     }
-
     o2.close();
 
     return 0;
