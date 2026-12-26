@@ -1,5 +1,5 @@
 // Similar to default arguments, templates can also be set to have a default type.
-// The assigned type of a default template can still be altered later in a similar way.
+// The assigned type of a default template can still be altered later in an akin way.
 
 #include <iostream>
 using namespace std;
@@ -31,7 +31,7 @@ int main()
     temp <> p(5.23, 'n', true);
     p.display();
 
-    temp <string, double, int> q("DRY is a vital concept of programing", 5.23645, 7);
+    temp <string, double, int> q("D.R.Y. is a vital concept of programming", 5.23645, 7);
     q.display();
 
     return 0;
